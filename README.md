@@ -2,7 +2,7 @@
 
 Bienvenido/a a este repositorio. 
 
-Este espacio está dedicado a recopilar, organizar y compartir mi evolución como desarrollador/a. Aquí encontrarás tanto las prácticas y proyectos realizados durante mi formación académica/curso, como iniciativas personales desarrolladas por curiosidad y pasión por la tecnología.
+Este espacio está dedicado a recopilar, organizar y compartir mi evolución como desarrollador. Aquí encontrarás tanto las prácticas y proyectos realizados durante mi formación académica/curso, como iniciativas personales desarrolladas por curiosidad y pasión por la tecnología.
 
 ---
 
